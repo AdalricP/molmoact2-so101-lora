@@ -16,12 +16,12 @@ LoRA on the VLM (action expert fully trained) · bf16 · batch 16 · mean/std no
 
 ## Weights
 
-🤗 `<HF_REPO_LINK_HERE>` (full merged model, ~11.5 GB)
+🤗 **[AdalricP/molmoact2-so101-pickplace-lora](https://huggingface.co/AdalricP/molmoact2-so101-pickplace-lora)** (full merged model, ~11.5 GB)
 
 ## Use
 
 ```bash
-lerobot-rollout --policy.path=<HF_REPO_LINK_HERE> \
+lerobot-rollout --policy.path=AdalricP/molmoact2-so101-pickplace-lora \
   --robot.type=so101_follower --robot.port=/dev/ttyACM0 \
   --task="pick up the cube" --duration=30
 ```
