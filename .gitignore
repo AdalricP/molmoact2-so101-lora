@@ -1,0 +1,6 @@
+# artifacts
+outputs/
+*.safetensors
+*.pt
+*.pth
+__pycache__/
